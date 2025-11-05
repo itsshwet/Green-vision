@@ -1,0 +1,92 @@
+# =========================================================
+# 🐍 PYTHON / FASTAPI / ML PROJECT GITIGNORE
+# =========================================================
+
+# ---- Python bytecode ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Virtual Environments ----
+venv/
+.env/
+.env.bak/
+.venv/
+*.env
+
+# ---- Conda Environment ----
+*.conda
+*.lock
+environment.yml
+
+# ---- Build / Packaging ----
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# ---- Logs / Temp ----
+*.log
+logs/
+*.tmp
+temp/
+tmp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- System Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# ---- Data / Models ----
+data/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.pkl
+*.h5
+*.pt
+*.joblib
+*.sav
+*.model
+
+# ---- Secrets ----
+*.env
+.env.*
+secrets.json
+credentials.json
+config.json
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- OS Specific ----
+__MACOSX/
+
+# ---- Pycharm ----
+.idea/
+*.iml
+
+# ---- Temporary files ----
+*.bak
+*.swp
+
+# ---- FastAPI / Uvicorn ----
+*.db
+*.sqlite3
+*.sqlite
